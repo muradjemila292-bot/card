@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(200, 100%, 50%);
+}
+.container{
+    width: 90%;
+    margin: 20px auto;
+    display: flex;
+    gap: 20px;
+}
+.card{
+    width: 250px;
+    height: 350px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+h2{
+    border: none;
+}
+.center{
+    align-self: center;
+    text-align: center;
+}
+.right{
+    align-self: flex-end;
+    transform: rotate(180deg);
+}
